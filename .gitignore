@@ -1,0 +1,23 @@
+# --- Environnements Python ---
+env/
+.venv/
+venv/
+
+# --- Fichiers générés par Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Système ---
+.DS_Store
+
+# --- Secrets (ne JAMAIS les commiter) ---
+.env
+deployments/nginx/.htpasswd
+deployments/nginx/certs/
+*.key
+*.pem
+
+# --- Fichiers de test locaux ---
+data.json
